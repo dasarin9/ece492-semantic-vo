@@ -1,0 +1,10 @@
+dataset/
+*.zip
+*:Zone.Identifier
+orb_trajectory_*.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
