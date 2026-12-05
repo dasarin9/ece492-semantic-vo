@@ -4,7 +4,7 @@
 Classical monocular Visual Odometry (VO) using ORB features in a static world and has pose drift when keypoints are tracked on moving vehicles or pedestrians. This project extends a classical ORB + Essential Matrix monocular VO pipeline on the KITTI Odometry benchmark with real-time semantic segmentation (`LRASPP-MobileNetV3-Large`) and morphological dilation to mask out dynamic movements before feature extraction.
 
 ## Video Presentation
-* **Final Video Report:** [Watch Video](PASTE_PUBLIC_OR_UNLISTED_VIDEO_LINK_HERE)
+* **Final Video Report:** [Watch Video]([https://drive.google.com/file/d/1hj2sAs8CvVrgMFeNtGOwM2ZwTIu843GO/view?usp=sharing])
 
 ## Setup & Installation
 ```bash
@@ -58,4 +58,4 @@ Plots and annotated worst-error failure cases are saved in `results/figures/` an
 * `docs/` — Stage 1 planning document and Stage 2 written response
 
 ## AI Usage Statement
-AI coding assistants were used to help with the initial single-file ORB script, debug OpenCV math and Git/WSL environment issues, and for plotting and documentation. All experimental runs, parameter choices, failure-case analyses, and final evaluations were executed and verified by the team.
+AI assistants were used to help with the initial ORB script, debug OpenCV math and Git/WSL environment issues, and for plotting and documentation. All experimental runs, parameter choices, failure-case analyses, and final evaluations were executed and verified by the team.
